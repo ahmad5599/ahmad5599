@@ -1,4 +1,4 @@
-### Hi, I'm Ahmad 👋
+### Hi, I'm Muhammad Ahmad Hamid 👋
 Full-stack engineer in Lahore (PKT, UTC+5) building web platforms and serverless backends for fintech, healthcare and telecom.
 
 **Open to:** part-time remote contract work (evenings PKT, replies within 24h)

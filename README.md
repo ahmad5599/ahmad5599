@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Ahmad 👋
+Full-stack engineer in Lahore (PKT, UTC+5) building web platforms and serverless backends for fintech, healthcare and telecom.
 
-<!--
-**ahmad5599/ahmad5599** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Open to:** part-time remote contract work (evenings PKT, replies within 24h)
 
-Here are some ideas to get you started:
+**Stack:** React · Next.js · TypeScript · Node.js · Go · AWS Lambda · PostgreSQL · Prisma · Stripe
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I've shipped**
+- Multi-currency payments integration for a banking platform (Go microservices, Vue)
+- Stripe Connect onboarding flows
+- Serverless AWS chatbot backend for a telecom (Web and WhatsApp)
+
+**Public projects**
+- portfolio-ahmad: Next.js CMS portfolio with admin and on-demand CV PDFs
+- mysql-mcp-server: MCP server for SQL databases
+- vulnerability-monitor-dashboard: real-time security feed (in progress)
+
+📫 [Email](mailto:ahmadhamid3244@gmail.com) · [LinkedIn](https://linkedin.com/in/ahmad-hamid) · [Portfolio](https://muhammad-ahmad-hamid.netlify.app)

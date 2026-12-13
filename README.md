@@ -13,6 +13,5 @@ Full-stack engineer in Lahore (PKT, UTC+5) building web platforms and serverless
 **Public projects**
 - portfolio-ahmad: Next.js CMS portfolio with admin and on-demand CV PDFs
 - mysql-mcp-server: MCP server for SQL databases
-- vulnerability-monitor-dashboard: real-time security feed (in progress)
 
 📫 [Email](mailto:ahmadhamid3244@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-ahmad-hamid/) · [Portfolio](https://muhammad-ahmad-hamid.netlify.app)
